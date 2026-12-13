@@ -1,5 +1,4 @@
-# pricing-packaging-audit
-Claude skill that evaluates SaaS pricing tiers against competitor models and ICP segments to flag upgrade bottlenecks, feature-gating mistakes, and value-metric mismatches.
+
 # Pricing & Packaging Tear-Down Simulator (Claude)
 
 Evaluate your SaaS pricing tiers against competitor models and target customer segments to spot value-metric mismatches, broken upgrade paths, and feature-gating mistakes.
